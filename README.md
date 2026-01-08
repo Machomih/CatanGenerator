@@ -1,4 +1,6 @@
-# Nuxt Minimal Starter
+# Catan Board Generator
+
+A Nuxt.js application for generating randomized Settlers of Catan game boards.
 
 Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
 
